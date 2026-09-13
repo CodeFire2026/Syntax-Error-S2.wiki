@@ -18,17 +18,3 @@ Este es el repositorio del grupo **Syntax Error S2**, donde se encuentran los tr
 
 - [README del repositorio](https://github.com/CodeFire2026/Syntax-Error-S2/blob/main/Readme.md)
 - [Ejercicio 4-3 de Python](https://github.com/CodeFire2026/Syntax-Error-S2/blob/main/Python/ejercicio4-3.py)
-
-## Integrantes
-
-- Gustavo Alaniz            
-- Matias Lopez
-- Luciano Morcillo          
-- Emanuel Nuñez             
-- Jesus Perez               
-- Rodrigo Sanchez 
-- Bruno Sosa 
-- Juan Sosa 
-- Michael Súarez 
-- Cristian Vidal 
-
